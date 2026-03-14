@@ -1,0 +1,12 @@
+
+{
+    "nombre": "API Rest Expres - Usuarios y cursos",
+    "configDB": {
+
+    },
+    "configToken":{
+        "SEED": "secret",
+        "expiration": "24h"
+
+    }
+}

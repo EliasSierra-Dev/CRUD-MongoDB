@@ -1,0 +1,15 @@
+
+{
+    "nombre": "API Rest Expres - Usuarios y cursos",
+    "configDB": {
+        "HOST": "mongodb://127.0.0.1:27017/demo"
+
+    },
+    "configToken":{
+        "SEED": "secret",
+        "expiration": "24h"
+
+    }
+}
+
+
